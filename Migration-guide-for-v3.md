@@ -11,3 +11,4 @@ The library no longer supports Node.js versions below 8.
 Due to replacement of the underlying HTTP client, the API have changed slightly. See [axios](https://github.com/axios/axios) for full documentation. Some highlights mentioned below.
 
 - Request option `uri` -> `url`
+- Request option `json` -> `data`
